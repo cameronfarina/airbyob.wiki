@@ -20,5 +20,5 @@ AirBYOB, an AirBnb clone, is an app designed to help users find places to stay a
 * users will be able to leave reviews for their hosts and the property at which they stayed
 * hosts will be able to leave reviews for the users who stayed at their property
 
-**7. README: **
+**7. README: 1 day**
 * an extensive overview of the application
