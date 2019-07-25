@@ -1,10 +1,10 @@
 # Users
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| name        | string    | not null              |
-| email       | string    | not null              |
+| column name | data type | details               | indexed|
+|-------------|-----------|-----------------------|--------|
+| id          | integer   | not null, primary key | false  |
+| name        | string    | not null              | fale   |
+| email       | string    | not null              | true   |
 
 index: email
 
