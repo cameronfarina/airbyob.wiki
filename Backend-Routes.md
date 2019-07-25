@@ -14,5 +14,9 @@
 * DELETE / api / listings /: id - remove a listing
 
 ## REVIEWS
-* POST / api / listings /: listing_id / review - create review
-* DELETE / api / listings /: listing_id / review - delete review
+* POST / api /: bookingslot_id /: listing_id / review - create review for listing
+* POST / api /: bookingslot_id /: host_id / review - create review for host
+* POST / api /: bookingslot_id /: user_id / review - create review for user
+* DELETE / api /: bookingslot_id /: listing_id / review - delete review for listing
+* DELETE / api /: bookingslot_id /: host_id / review - delete review for host
+* DELETE / api /: bookingslot_id /: user_id / review - delete review for user
