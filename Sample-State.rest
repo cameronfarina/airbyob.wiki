@@ -1,4 +1,5 @@
-`state = {
+```javascript
+state = {
  entities: {
      listings: {
        1: {
@@ -97,4 +98,4 @@
    }
  }
 }
-`
+```
