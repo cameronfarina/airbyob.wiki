@@ -1,5 +1,4 @@
-Users
-
+# Users
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -7,9 +6,10 @@ Users
 | name        | string    | not null              |
 | email       | string    | not null              |
 
+index: email
 
-Listings
 
+# Listings
 
 | column name  | data type | details                                  |
 |--------------|-----------|------------------------------------------|
@@ -21,8 +21,8 @@ Listings
 | price        | float     | not null                                 |
 
 
-Photos
 
+# Photos
 
 | column name | data type | details                                     |
 |-------------|-----------|---------------------------------------------|
@@ -33,8 +33,7 @@ Photos
 | caption     | string    | not null                                    |
 
 
-BookingSlots
-
+# BookingSlots
 
 | column name | data type | details                                     |
 |-------------|-----------|---------------------------------------------|
@@ -45,8 +44,7 @@ BookingSlots
 | end_date    | date      | not null                                    |
 
 
-Hosts
-
+# Hosts
 
 | column name | data type | details                                  |
 |-------------|-----------|------------------------------------------|
@@ -57,8 +55,7 @@ Hosts
 
 
 
-Reviews
-
+# Reviews
 
 | column name     | data type | details                                          |
 |-----------------|-----------|--------------------------------------------------|
