@@ -5,8 +5,8 @@
 | id          | integer   | not null, primary key | true   |
 | name        | string    | not null              | false  |
 | email       | string    | not null              | true   |
-
-index: email
+| created_at  | datetime  | not null              | false  |
+| updated_at  | datetime  | not null              | false  |
 
 
 # Listings
@@ -22,6 +22,8 @@ index: email
 | description  | string    | not null                                 | false  |
 | is_furnished | boolean   | not null                                 | false  |
 | price        | float     | not null                                 | false  |
+| created_at   | datetime  | not null                                 | false  |
+| updated_at   | datetime  | not null                                 | false  |
 
 
 
@@ -34,6 +36,8 @@ index: email
 | listing_id  | integer   | not null, foreign key (references listings) | true   |
 | url         | string    | not null                                    | false  |
 | caption     | string    | not null                                    | false  |
+| created_at  | datetime  | not null                                    | false  |
+| updated_at  | datetime  | not null                                    | false  |
 
 
 # BookingSlots
@@ -45,7 +49,8 @@ index: email
 | listing_id  | integer   | not null, foreign key (references listings) | true   |
 | start_date  | date      | not null                                    | false  |
 | end_date    | date      | not null                                    | false  |
-
+| created_at  | datetime  | not null                                    | false  |
+| updated_at  | datetime  | not null                                    | false  |
 
 # Hosts
 
@@ -55,7 +60,8 @@ index: email
 | user_id     | integer   | not null, foreign key (references users) | true   |
 | name        | string    | not null                                 | false  |
 | email       | string    | not null                                 | true   |
-
+| created_at  | datetime  | not null                                 | false  |
+| updated_at  | datetime  | not null                                 | false  |
 
 
 # Reviews
@@ -69,5 +75,6 @@ index: email
 | booking_slot_id | integer   | not null, foreign key (references booking_slots) | false  |
 | body            | text      | not null                                         | false  |
 | stars           | integer   | not null                                         | false  |
-
+| created_at      | datetime  | not null                                         | false  |
+| updated_at      | datetime  | not null                                         | false  |
 
