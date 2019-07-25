@@ -1,4 +1,4 @@
-
+```javascript
 Root
   App
     Navbar
@@ -42,3 +42,4 @@ Main Components:
       GoogleMapComponent
       CalendarComponent
       ReviewComponent
+```
