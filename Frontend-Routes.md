@@ -1,45 +1,45 @@
 ```javascript
 Root
-  App
-    Navbar
-    { main component }
-    Footer
+  * App
+    1. Navbar
+    2. { main component }
+    3. Footer
 
 Main Components:
   /index (while logged out)
-    Splash
-    BookingForm
+    1. Splash
+    2. BookingForm
 
   /index (while logged in)
-    WhatCanWeHelpYouFindComponent
-    RecommendedForYouComponent
-    TravelTheWorldComponent
+    1. WhatCanWeHelpYouFindComponent
+    2. RecommendedForYouComponent
+    3. TravelTheWorldComponent
 
   /login
-    SessionForm
+    1. SessionForm
 
   /signup
-    SessionForm
+    1. SessionForm
 
   /users/show/userId
-    UserProfileComponent
+    1. UserProfileComponent
   
   /homes
-    FilterComponent
-    TravelTheWorldComponent
-    LuxeComponent
-    TopPlacesToStayComponent
+    1. FilterComponent
+    2. TravelTheWorldComponent
+    3. LuxeComponent
+    4. TopPlacesToStayComponent
 
   /location/homes
-    FilterComponent
-    ListingListComponent
-    GoogleMapComponent
+    1. FilterComponent
+    2. ListingListComponent
+    3. GoogleMapComponent
 
   /rooms/listingId
-    IndividualListingComponent
-      BookingComponent
-      DisplayPhotosComponent
-      GoogleMapComponent
-      CalendarComponent
-      ReviewComponent
+    1. IndividualListingComponent
+      a. BookingComponent
+      b. DisplayPhotosComponent
+      c. GoogleMapComponent
+      d. CalendarComponent
+      e. ReviewComponent
 ```
