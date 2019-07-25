@@ -2,8 +2,8 @@
 
 | column name | data type | details               | indexed|
 |-------------|-----------|-----------------------|--------|
-| id          | integer   | not null, primary key | false  |
-| name        | string    | not null              | fale   |
+| id          | integer   | not null, primary key | true   |
+| name        | string    | not null              | false  |
 | email       | string    | not null              | true   |
 
 index: email
@@ -11,60 +11,63 @@ index: email
 
 # Listings
 
-| column name  | data type | details                                  |
-|--------------|-----------|------------------------------------------|
-| id           | integer   | not null, primary key                    |
-| host_id      | integer   | not null, foreign_key (references hosts) |
-| location     | string    | not null                                 |
-| description  | string    | not null                                 |
-| is_furnished | boolean   | not null                                 |
-| price        | float     | not null                                 |
+| column name  | data type | details                                  |indexed |
+|--------------|-----------|------------------------------------------|--------|
+| id           | integer   | not null, primary key                    | true   |
+| host_id      | integer   | not null, foreign_key (references hosts) | true   |
+| city         | string    | not null                                 | true   |
+| state        | string    | not null                                 | true   |
+| country      | string    | not null                                 | true   |
+| address      | string    | not null                                 | true   |
+| description  | string    | not null                                 | false  |
+| is_furnished | boolean   | not null                                 | false  |
+| price        | float     | not null                                 | false  |
 
 
 
 # Photos
 
-| column name | data type | details                                     |
-|-------------|-----------|---------------------------------------------|
-| id          | integer   | not null, primary key                       |
-| user_id     | integer   | not null, foreign key (references users)    |
-| listing_id  | integer   | not null, foreign key (references listings) |
-| url         | string    | not null                                    |
-| caption     | string    | not null                                    |
+| column name | data type | details                                     |indexed |
+|-------------|-----------|---------------------------------------------|--------|
+| id          | integer   | not null, primary key                       | true   |
+| user_id     | integer   | not null, foreign key (references users)    | true   |
+| listing_id  | integer   | not null, foreign key (references listings) | true   |
+| url         | string    | not null                                    | false  |
+| caption     | string    | not null                                    | false  |
 
 
 # BookingSlots
 
-| column name | data type | details                                     |
-|-------------|-----------|---------------------------------------------|
-| id          | integer   | not null, primary key                       |
-| user_id     | integer   | not null, foreign key (references users)    |
-| listing_id  | integer   | not null, foreign key (references listings) |
-| start_date  | date      | not null                                    |
-| end_date    | date      | not null                                    |
+| column name | data type | details                                     |indexed |
+|-------------|-----------|---------------------------------------------|--------|
+| id          | integer   | not null, primary key                       | true   |
+| user_id     | integer   | not null, foreign key (references users)    | true   |
+| listing_id  | integer   | not null, foreign key (references listings) | true   |
+| start_date  | date      | not null                                    | false  |
+| end_date    | date      | not null                                    | false  |
 
 
 # Hosts
 
-| column name | data type | details                                  |
-|-------------|-----------|------------------------------------------|
-| id          | integer   | not null, primary key                    |
-| user_id     | integer   | not null, foreign key (references users) |
-| name        | string    | not null                                 |
-| email       | string    | not null                                 |
+| column name | data type | details                                  |indexed |
+|-------------|-----------|------------------------------------------|--------|
+| id          | integer   | not null, primary key                    | true   |
+| user_id     | integer   | not null, foreign key (references users) | true   |
+| name        | string    | not null                                 | false  |
+| email       | string    | not null                                 | true   |
 
 
 
 # Reviews
 
-| column name     | data type | details                                          |
-|-----------------|-----------|--------------------------------------------------|
-| id              | integer   | not null, primary key                            |
-| user_id         | integer   | not null, foreign key (references users)         |
-| host_id         | integer   | not null, foreign key (references hosts)         |
-| listing_id      | integer   | not null, foreign key (references listings)      |
-| booking_slot_id | integer   | not null, foreign key (references booking_slots) |
-| body            | text      | not null                                         |
-| stars           | integer   | not null                                         |
+| column name     | data type | details                                          |indexed |
+|-----------------|-----------|--------------------------------------------------|--------|
+| id              | integer   | not null, primary key                            | false  |
+| user_id         | integer   | not null, foreign key (references users)         | false  |
+| host_id         | integer   | not null, foreign key (references hosts)         | false  |
+| listing_id      | integer   | not null, foreign key (references listings)      | false  |
+| booking_slot_id | integer   | not null, foreign key (references booking_slots) | false  |
+| body            | text      | not null                                         | false  |
+| stars           | integer   | not null                                         | false  |
 
 
