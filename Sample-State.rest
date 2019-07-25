@@ -86,14 +86,14 @@ state = {
          start_date: 9/1/19,
          end_date: 10/15/19
        },
-     ui: {
+   ui: {
        loading: true
      },
-     errors: {
+   errors: {
        login: ['incorrect username/password combination'],
        homepageForm: ['required sections cannot be blank']
        },
-     session: { currentUserId: 3 }
+   session: { currentUserId: 3 }
      }
    }
  }
