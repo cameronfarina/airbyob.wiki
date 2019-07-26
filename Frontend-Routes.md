@@ -21,7 +21,7 @@ Main Components:
   /signup
     1. SessionForm
 
-  /users/show/userId
+  /users/show/:userId
     1. UserProfileComponent
   
   /homes
