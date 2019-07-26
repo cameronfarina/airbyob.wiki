@@ -14,7 +14,7 @@
 | column name  | data type | details                                  |indexed |
 |--------------|-----------|------------------------------------------|--------|
 | id           | integer   | not null, primary key                    | true   |
-| host_id      | integer   | not null, foreign_key (references hosts) | true   |
+| user_id      | integer   | not null, foreign_key (references hosts) | true   |
 | city         | string    | not null                                 | true   |
 | state        | string    | not null                                 | true   |
 | country      | string    | not null                                 | true   |
@@ -52,17 +52,6 @@
 | created_at  | datetime  | not null                                    | false  |
 | updated_at  | datetime  | not null                                    | false  |
 
-# Hosts
-
-| column name | data type | details                                  |indexed |
-|-------------|-----------|------------------------------------------|--------|
-| id          | integer   | not null, primary key                    | true   |
-| user_id     | integer   | not null, foreign key (references users) | true   |
-| name        | string    | not null                                 | false  |
-| email       | string    | not null                                 | true   |
-| created_at  | datetime  | not null                                 | false  |
-| updated_at  | datetime  | not null                                 | false  |
-
 
 # Reviews
 
@@ -70,7 +59,6 @@
 |-----------------|-----------|--------------------------------------------------|--------|
 | id              | integer   | not null, primary key                            | false  |
 | user_id         | integer   | not null, foreign key (references users)         | false  |
-| host_id         | integer   | not null, foreign key (references hosts)         | false  |
 | listing_id      | integer   | not null, foreign key (references listings)      | false  |
 | booking_slot_id | integer   | not null, foreign key (references booking_slots) | false  |
 | body            | text      | not null                                         | false  |
