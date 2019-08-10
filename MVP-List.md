@@ -9,14 +9,14 @@ AirBYOB, an AirBnb clone, is an app designed to help users find places to stay a
 **3. Spots: 1 day**
 * users can view different listings
 
-**4. Spots search & Google Maps on search: 1 day**
+**4. Spots search & Google Maps on search: 3 day**
 * users can search (by location & availability) via Google Maps
 * search will begin to auto-suggest based on user input
 
-**5. Bookings: 1 day**
+**5. Bookings: 3 day**
 * users can book a listing for a specific time period
 
-**6. Reviews: 1 day**
+**6. Reviews: 2 day**
 * users will be able to leave reviews for their hosts and the property at which they stayed
 * hosts will be able to leave reviews for the users who stayed at their property
 
